@@ -1,0 +1,412 @@
+"dates": {
+    "maximum": "2025-11-26",
+    "minimum": "2025-10-15"
+},
+"page": 1,
+"results": [
+    {
+        "adult": false,
+        "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+        "genre_ids": [
+            18,
+            27,
+            14
+        ],
+        "id": 1062722,
+        "original_language": "en",
+        "original_title": "Frankenstein",
+        "overview": "Un científico brillante y obsesivo, Victor Frankenstein, en su ambición por desafiar a la muerte, da vida a una criatura ensamblada con partes de cadáveres. Pese a tratarse de una proeza científica, Frankenstein considera que la criatura carece de inteligencia y la rechaza. Dolida, esta se rebela contra su creador.",
+        "popularity": 432.2216,
+        "poster_path": "/hTj8x0ElKldJyAjTYvaqxkQNxxN.jpg",
+        "release_date": "2025-10-17",
+        "title": "Frankenstein",
+        "video": false,
+        "vote_average": 7.8,
+        "vote_count": 1624
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/zpEWFNqoN8Qg1SzMMHmaGyOBTdW.jpg",
+        "genre_ids": [
+            28,
+            53,
+            80
+        ],
+        "id": 1054867,
+        "original_language": "en",
+        "original_title": "One Battle After Another",
+        "overview": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+        "popularity": 379.5305,
+        "poster_path": "/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
+        "release_date": "2025-09-23",
+        "title": "Una batalla tras otra",
+        "video": false,
+        "vote_average": 7.513,
+        "vote_count": 1515
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/7FDVhmCur4LMOfnXMteiSCtsdOb.jpg",
+        "genre_ids": [
+            28,
+            12,
+            14
+        ],
+        "id": 1116465,
+        "original_language": "zh",
+        "original_title": "传说",
+        "overview": "Un arqueólogo nota que la textura de las reliquias descubiertas durante la excavación de un glaciar se parece mucho a un colgante de jade visto en uno de sus sueños. Él y su equipo se embarcan en una expedición a las profundidades del glaciar.",
+        "popularity": 350.7234,
+        "poster_path": "/jvrSYRtgHTu3oqJN1X7LWZoekB6.jpg",
+        "release_date": "2024-07-05",
+        "title": "El descubridor de leyendas",
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 82
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/5lQ4euO30sDin5nCifvi0vURFNd.jpg",
+        "genre_ids": [
+            28,
+            35,
+            10751
+        ],
+        "id": 1248226,
+        "original_language": "en",
+        "original_title": "Playdate",
+        "overview": "Brian acaba de ser despedido de su trabajo, y se convierte en un padre que se queda en casa. Acepta una invitación para jugar de otro padre, que resulta ser un bala perdida.",
+        "popularity": 250.7214,
+        "poster_path": "/sWhglhFoGA0T7n5U6Yi0t8LBGjA.jpg",
+        "release_date": "2025-11-05",
+        "title": "Juegos de niños",
+        "video": false,
+        "vote_average": 6.309,
+        "vote_count": 233
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/ebyxeBh56QNXxSJgTnmz7fXAlwk.jpg",
+        "genre_ids": [
+            28,
+            878,
+            12
+        ],
+        "id": 1242898,
+        "original_language": "en",
+        "original_title": "Predator: Badlands",
+        "overview": "Un joven Predator rechazado por su clan encuentra un aliado inesperado en Thia y emprende un peligroso viaje en busca del adversario definitivo.",
+        "popularity": 230.8365,
+        "poster_path": "/iANU8C9n6lH7Wx0MbOdM4aATfrW.jpg",
+        "release_date": "2025-11-05",
+        "title": "Predator: Badlands",
+        "video": false,
+        "vote_average": 7.401,
+        "vote_count": 387
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/ufqytAlziHq5pljKByGJ8IKhtEZ.jpg",
+        "genre_ids": [
+            53,
+            80,
+            9648
+        ],
+        "id": 425274,
+        "original_language": "en",
+        "original_title": "Now You See Me: Now You Don't",
+        "overview": "Los Cuatro Jinetes regresan junto a una nueva generación de ilusionistas en una extraordinaria aventura que contiene giros asombrosos, sorpresas alucinantes y trucos de magia nunca vistos en la gran pantalla.",
+        "popularity": 166.071,
+        "poster_path": "/Aspr0HcItNVbgLC8cV0ZAO0EBcc.jpg",
+        "release_date": "2025-11-12",
+        "title": "Ahora me ves 3",
+        "video": false,
+        "vote_average": 6.301,
+        "vote_count": 193
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/gtKglOSEq3d4MgQE4VsrT1sRkd0.jpg",
+        "genre_ids": [
+            16,
+            28
+        ],
+        "id": 1539104,
+        "original_language": "ja",
+        "original_title": "劇場版 呪術廻戦「渋谷事変 特別編集版」×「死滅回游 先行上映」",
+        "overview": "",
+        "popularity": 165.2137,
+        "poster_path": "/a4QuZ6oW71zCpwVW08u3fHBxc6E.jpg",
+        "release_date": "2025-11-07",
+        "title": "JUJUTSU KAISEN: Ejecución",
+        "video": false,
+        "vote_average": 3.4,
+        "vote_count": 21
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/xmnqFHhGNYHf5JFy4GSfiIEG0ly.jpg",
+        "genre_ids": [
+            80,
+            28,
+            18
+        ],
+        "id": 1429738,
+        "original_language": "th",
+        "original_title": "ตี๋ใหญ่ ฤกษ์ดาวโจร",
+        "overview": "Bangkok, década de 1980. Un astuto ladrón que da golpes audaces deja perplejos al público y las autoridades... hasta que un policía se propone atraparlo.",
+        "popularity": 155.3802,
+        "poster_path": "/wM125GkMUzSyjPzNqvx9j2UHYV7.jpg",
+        "release_date": "2025-11-12",
+        "title": "Tee Yai: Nacido para el crimen",
+        "video": false,
+        "vote_average": 5.019,
+        "vote_count": 26
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/l8pwO23MCvqYumzozpxynCNfck1.jpg",
+        "genre_ids": [
+            10749,
+            14,
+            12
+        ],
+        "id": 967941,
+        "original_language": "en",
+        "original_title": "Wicked: For Good",
+        "overview": "Mientras la multitud alza su clamor contra la Bruja Malvada, Glinda y Elphaba deberán unirse una vez más. Con su singular amistad convertida en el punto de inflexión de su futuro, tendrán que mirarse a los ojos con honestidad y compasión para afrontar su transformación personal y cambiar el destino de todo Oz.",
+        "popularity": 150.3863,
+        "poster_path": "/wYsUVsMvtZDrTRJi0T2OpEp33Og.jpg",
+        "release_date": "2025-11-16",
+        "title": "Wicked Parte II",
+        "video": false,
+        "vote_average": 6.434,
+        "vote_count": 113
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+        "genre_ids": [
+            16,
+            28,
+            14,
+            53
+        ],
+        "id": 1311031,
+        "original_language": "ja",
+        "original_title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+        "overview": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+        "popularity": 149.4179,
+        "poster_path": "/iWLV12z9oexSRLz2WKyqCZbKoPA.jpg",
+        "release_date": "2025-07-18",
+        "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+        "video": false,
+        "vote_average": 7.645,
+        "vote_count": 558
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/6zKjoOOb3OZnZuiHtQZn4Kd69Gq.jpg",
+        "genre_ids": [
+            27,
+            53
+        ],
+        "id": 1197137,
+        "original_language": "en",
+        "original_title": "Black Phone 2",
+        "overview": "Ambientada en 1982, cuatro años después de que Finney Blake lograra matar al secuestrador y asesino en serie conocido como \"The Grabber\". Finney, ahora marcado por el trauma, junto a su hermana menor Gwen, que tiene habilidades psíquicas, comienzan a tener visiones relacionadas con asesinatos ocurridos en un campamento cristiano en las Montañas Rocosas. Decididos a descubrir la verdad, viajan junto con Ernesto, un amigo, al campamento donde trabajó su madre, que también tenía dones psíquicos y fue víctima del asesino.",
+        "popularity": 143.9958,
+        "poster_path": "/zOg5AGbEv4wkhMUr205GoNAUi3n.jpg",
+        "release_date": "2025-10-15",
+        "title": "Black Phone 2",
+        "video": false,
+        "vote_average": 6.9,
+        "vote_count": 547
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+        "genre_ids": [
+            16,
+            28,
+            10749,
+            14
+        ],
+        "id": 1218925,
+        "original_language": "ja",
+        "original_title": "チェンソーマン レゼ篇",
+        "overview": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
+        "popularity": 116.2297,
+        "poster_path": "/1CfZCb56vWjq37uXtbKNMevMzwG.jpg",
+        "release_date": "2025-09-19",
+        "title": "Chainsaw Man - La película: El arco de Reze",
+        "video": false,
+        "vote_average": 7.795,
+        "vote_count": 212
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/zdva2LmrzZ0OdTI27ayzKPw0wkF.jpg",
+        "genre_ids": [
+            16,
+            10751,
+            35,
+            12,
+            9648
+        ],
+        "id": 1084242,
+        "original_language": "en",
+        "original_title": "Zootopia 2",
+        "overview": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
+        "popularity": 101.934,
+        "poster_path": "/oDaWFIrBuOaFrTmBpAlMfmsa81N.jpg",
+        "release_date": "2025-11-26",
+        "title": "Zootrópolis 2",
+        "video": false,
+        "vote_average": 7,
+        "vote_count": 10
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/pU9cz8mZjzwyPAcJDPXBlK99BoR.jpg",
+        "genre_ids": [
+            16,
+            10751,
+            35,
+            12,
+            14
+        ],
+        "id": 1117857,
+        "original_language": "en",
+        "original_title": "In Your Dreams",
+        "overview": "Stevie y su hermano pequeño Elliot viajan al absurdo mundo de sus sueños para pedirle a Sandman que les conceda un deseo: la familia perfecta.",
+        "popularity": 99.8913,
+        "poster_path": "/z2v3lNAA2ymrZuKof4J2vqFIBdw.jpg",
+        "release_date": "2025-11-07",
+        "title": "En sueños",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 76
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/jOuu4mEBOuJVb6CkkmRDpjnrZed.jpg",
+        "genre_ids": [
+            27,
+            9648
+        ],
+        "id": 937941,
+        "original_language": "en",
+        "original_title": "Shelby Oaks",
+        "overview": "Cuando un documentalista descubre una nueva pista perturbadora, la búsqueda desesperada de una mujer por su hermana perdida hace mucho tiempo se convierte en obsesión al darse cuenta de que el demonio imaginario de su infancia puede haber sido real.",
+        "popularity": 92.5641,
+        "poster_path": "/posg4KruTmo7Maf0xAYTRdeSpzY.jpg",
+        "release_date": "2025-10-02",
+        "title": "Shelby Oaks",
+        "video": false,
+        "vote_average": 5.6,
+        "vote_count": 56
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+        "genre_ids": [
+            14,
+            10402,
+            35,
+            16
+        ],
+        "id": 803796,
+        "original_language": "en",
+        "original_title": "KPop Demon Hunters",
+        "overview": "Cuando no están llenando estadios, las superestrellas del K-pop Rumi, Mira y Zoey usan sus poderes secretos para proteger a sus fans de una amenaza sobrenatural.",
+        "popularity": 88.3037,
+        "poster_path": "/swQRKmW7RLhncPYHvM0RHz8b7bT.jpg",
+        "release_date": "2025-06-20",
+        "title": "Las guerreras k-pop",
+        "video": false,
+        "vote_average": 8.208,
+        "vote_count": 1927
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/2YOnE2qmoyyOUqQsFit12gDSauk.jpg",
+        "genre_ids": [
+            35,
+            18,
+            80
+        ],
+        "id": 1242419,
+        "original_language": "en",
+        "original_title": "Roofman",
+        "overview": "",
+        "popularity": 81.6054,
+        "poster_path": "/cntGBm2Kr1ZP9nwoES8tdaPnmo3.jpg",
+        "release_date": "2025-10-08",
+        "title": "Roofman",
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 175
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/docDyCJrhPoFXAckB1aOiIv9Mz0.jpg",
+        "genre_ids": [
+            28,
+            53,
+            878
+        ],
+        "id": 798645,
+        "original_language": "en",
+        "original_title": "The Running Man",
+        "overview": "En una América distópica en el año 2025, Ben Richards participa en el violento reality show \"The Running Man\" con el fin de ganar suficiente dinero para revivir a su hija gravemente enferma.",
+        "popularity": 71.8483,
+        "poster_path": "/5WYxFamHLqroV0TilEw0RqBPzqG.jpg",
+        "release_date": "2025-11-11",
+        "title": "The Running Man",
+        "video": false,
+        "vote_average": 6.829,
+        "vote_count": 140
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/tcBX2dtkNozZ0uDLVaxXrE6rqyN.jpg",
+        "genre_ids": [
+            27
+        ],
+        "id": 1038392,
+        "original_language": "en",
+        "original_title": "The Conjuring: Last Rites",
+        "overview": "Los investigadores de lo paranormal Ed y Lorraine Warren se enfrentan a un último caso aterrador en el que están implicadas entidades misteriosas a las que deben enfrentarse.",
+        "popularity": 71.484,
+        "poster_path": "/qdoqogLNR6myoRrxYFxF4UTkFne.jpg",
+        "release_date": "2025-09-03",
+        "title": "Expediente Warren: El último rito",
+        "video": false,
+        "vote_average": 6.985,
+        "vote_count": 1311
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/ajYw16ISz3qsdYTg4zy5rob1iAQ.jpg",
+        "genre_ids": [
+            35,
+            10402
+        ],
+        "id": 1425122,
+        "original_language": "en",
+        "original_title": "A Very Jonas Christmas Movie",
+        "overview": "Los Jonas Brothers tratan de llegar a casa a tiempo para pasar la Navidad con sus familias.",
+        "popularity": 70.7025,
+        "poster_path": "/rQp9P3CigiN3bgNm0NkYoSl3bMv.jpg",
+        "release_date": "2025-11-10",
+        "title": "Una Navidad muy Jonas Brothers",
+        "video": false,
+        "vote_average": 6.821,
+        "vote_count": 40
+    }
+],
+"total_pages": 352,
+"total_results": 7040
+}
+}
